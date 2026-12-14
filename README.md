@@ -6,7 +6,7 @@
 
 Бесплатно · Android 8.0+ · Без регистрации · Основные функции офлайн
 
-[**Официальный сайт**](https://epbloger.github.io/trachu/) · [**Поддержка**](mailto:helpmoorkis@yandex.ru)
+[**Скачать в RuStore**](https://www.rustore.ru/catalog/app/ru.epbloger.trachu) · [**Официальный сайт**](https://epbloger.github.io/trachu/) · [**Поддержка**](mailto:helpmoorkis@yandex.ru)
 
 </div>
 
