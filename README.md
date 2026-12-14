@@ -58,7 +58,7 @@
 
 ## Скачать
 
-Приложение готовится к публикации в RuStore. Ссылка на скачивание появится на [официальном сайте](https://epbloger.github.io/trachu/#download) после выхода.
+**ТРАЧУ. уже доступно в RuStore!** [Скачать приложение](https://www.rustore.ru/catalog/app/ru.epbloger.trachu) · [Официальный сайт](https://epbloger.github.io/trachu/).
 
 ## Документы и поддержка
 
